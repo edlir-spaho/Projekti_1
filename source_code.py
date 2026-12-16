@@ -1,6 +1,18 @@
 #Strtuktura Baze e Projektit
 #Python Variables - Edliri
+a=5
+b=2.5
+print(a)
+print(type(a))
+print(b)
+print(type(b))
 
+a='m'
+b='Tirane'
+print(a)
+print(type(a))
+print(b)
+print(type(b))
 
 #Python Math Operators - Erindi
 
