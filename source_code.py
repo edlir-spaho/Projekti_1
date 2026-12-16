@@ -15,7 +15,10 @@
 
 
 #Python Functions - Orgesti
-
+def shuma(a,b,c):
+	return a+b+c
+shuma(4,7,9)
+shuma(5,7,8)
 
 #Python Data Collections -Juanna
 
