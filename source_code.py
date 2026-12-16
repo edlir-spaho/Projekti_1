@@ -20,6 +20,11 @@ def shuma(a,b,c):
 shuma(4,7,9)
 shuma(5,7,8)
 
+def produkti(a,b,c):
+	return a*b*c
+produkti(4,7,9)
+produkti(5,7,8)
+
 #Python Data Collections -Juanna
 
 
