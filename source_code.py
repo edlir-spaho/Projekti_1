@@ -1,7 +1,7 @@
 #Strtuktura Baze e Projektit
 #Python Variables - Edliri
-a='Usejd'
-b=250
+a=200 
+b=2.5 
 print(a)
 print(type(a))
 print(b)
