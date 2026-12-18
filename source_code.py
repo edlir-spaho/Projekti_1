@@ -1,7 +1,7 @@
 #Strtuktura Baze e Projektit
 #Python Variables - Edliri
-a=100
-b=50.75
+a=200 #Ndryshime te bera me commit ne Github
+b=2.5 #Ndryshime te bera me commit ne Github
 print(a)
 print(type(a))
 print(b)
